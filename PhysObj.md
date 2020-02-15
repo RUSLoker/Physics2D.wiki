@@ -3,4 +3,10 @@
 
 ### Concrete Methods
 - **draw(Canvas canvas, Paint paint)**
-- **rotate(double angle)**
+- **getCenter()**
+- **getSpeed()**
+- **getAcceleration()**
+- **getForce()**
+- **getBody()**
+- **getMass()**
+- **setForce(Vector2D force)**
